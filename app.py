@@ -1,20 +1,37 @@
+# --- FUNCIONES DE VALIDACIÓN (Tu Hotfix mejorado) ---
+def pedir_numero(mensaje):
+    while True:
+        try:
+            entrada = input(mensaje)
+            valor = float(entrada)
+            return valor
+        except ValueError:
+            print("⚠️  ¡ERROR! Debes ingresar solo números.")
+
+# --- LÓGICA DEL CUADRADO ---
 def area_cuadrado(lado):
     return lado * lado
 
 def perimetro_cuadrado(lado):
     return 4 * lado
 
-# --- INICIO DEL HOTFIX ---
-while True:
-    try:
-        # Intentamos convertir lo que escriba el usuario a float
-        entrada = input("Ingresa el valor del lado del cuadrado: ")
-        lado = float(entrada)
-        break  # ¡Éxito! Salimos del ciclo si no hubo error
-    except ValueError:
-        # Si hubo error (metieron letras), mostramos alerta y repetimos
-        print("⚠️  ¡ERROR! Debes ingresar solo números. Inténtalo de nuevo.")
-# --- FIN DEL HOTFIX ---
+# --- LÓGICA DEL RECTÁNGULO (Nueva Feature) ---
+def area_rectangulo(base, altura):
+    return base * altura
 
-print(f"El área es: {area_cuadrado(lado)}")
-print(f"El perímetro es: {perimetro_cuadrado(lado)}")
+def perimetro_rectangulo(base, altura):
+    return 2 * (base + altura)
+
+
+# --- EJECUCIÓN DEL PROGRAMA ---
+print("\n--- CÁLCULO DE CUADRADO ---")
+# Usamos la función pedir_numero para no repetir el while
+lado = pedir_numero("Ingresa el lado del cuadrado: ")
+print(f"Área: {area_cuadrado(lado)}")
+print(f"Perímetro: {perimetro_cuadrado(lado)}")
+
+print("\n--- CÁLCULO DE RECTÁNGULO ---")
+base = pedir_numero("Ingresa la base del rectángulo: ")
+altura = pedir_numero("Ingresa la altura del rectángulo: ")
+print(f"Área: {area_rectangulo(base, altura)}")
+print(f"Perímetro: {perimetro_rectangulo(base, altura)}")
