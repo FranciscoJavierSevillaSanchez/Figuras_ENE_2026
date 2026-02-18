@@ -22,6 +22,9 @@ def area_rectangulo(base, altura):
 def perimetro_rectangulo(base, altura):
     return 2 * (base + altura)
 
+# --- TRIÁNGULO: Solo Área ---
+def area_triangulo(base, altura):
+    return (base * altura) / 2
 
 # --- EJECUCIÓN DEL PROGRAMA ---
 print("\n--- CÁLCULO DE CUADRADO ---")
@@ -35,3 +38,8 @@ base = pedir_numero("Ingresa la base del rectángulo: ")
 altura = pedir_numero("Ingresa la altura del rectángulo: ")
 print(f"Área: {area_rectangulo(base, altura)}")
 print(f"Perímetro: {perimetro_rectangulo(base, altura)}")
+
+print("\n--- CÁLCULO DE TRIÁNGULO ---")
+base = pedir_numero("Ingresa la base del triángulo: ")
+altura = pedir_numero("Ingresa la altura del triángulo: ")
+print(f"Área: {area_triangulo(base, altura)}")
