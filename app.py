@@ -1,4 +1,5 @@
-# --- FUNCIONES DE VALIDACIÓN (Tu Hotfix mejorado) ---
+import math
+# --- FUNCIONES DE VALIDACIÓN (Hotfix mejorado) ---
 def pedir_numero(mensaje):
     while True:
         try:
@@ -15,7 +16,7 @@ def area_cuadrado(lado):
 def perimetro_cuadrado(lado):
     return 4 * lado
 
-# --- LÓGICA DEL RECTÁNGULO (Nueva Feature) ---
+# --- LÓGICA DEL RECTÁNGULO ---
 def area_rectangulo(base, altura):
     return base * altura
 
@@ -29,6 +30,13 @@ def area_triangulo(base, altura):
 # --- TRIÁNGULO: Solo Perimetro ---
 def perimetro_triangulo(lado1, lado2, lado3):
     return lado1 + lado2 + lado3
+
+# --- LÓGICA DEL CÍRCULO ---
+def area_circulo(radio):
+    return math.pi * (radio ** 2)
+
+def perimetro_circulo(radio):
+    return 2 * math.pi * radio
 
 # --- EJECUCIÓN DEL PROGRAMA ---
 print("\n--- CÁLCULO DE CUADRADO ---")
@@ -53,3 +61,9 @@ l1 = pedir_numero("Lado 1: ")
 l2 = pedir_numero("Lado 2: ")
 l3 = pedir_numero("Lado 3: ")
 print(f"Perímetro: {perimetro_triangulo(l1, l2, l3)}")
+
+print("\n--- CÁLCULO DE CÍRCULO ---")
+radio = pedir_numero("Ingresa el radio del círculo: ")
+print(f"Área: {area_circulo(radio):.2f}")      ###### El :.2f es para mostrar solo 2 decimales
+print(f"Perímetro: {perimetro_circulo(radio):.2f}")
+
