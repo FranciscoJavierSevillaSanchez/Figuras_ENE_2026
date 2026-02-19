@@ -26,6 +26,10 @@ def perimetro_rectangulo(base, altura):
 def area_triangulo(base, altura):
     return (base * altura) / 2
 
+# --- TRIÁNGULO: Solo Perimetro ---
+def perimetro_triangulo(lado1, lado2, lado3):
+    return lado1 + lado2 + lado3
+
 # --- EJECUCIÓN DEL PROGRAMA ---
 print("\n--- CÁLCULO DE CUADRADO ---")
 # Usamos la función pedir_numero para no repetir el while
@@ -43,3 +47,9 @@ print("\n--- CÁLCULO DE TRIÁNGULO ---")
 base = pedir_numero("Ingresa la base del triángulo: ")
 altura = pedir_numero("Ingresa la altura del triángulo: ")
 print(f"Área: {area_triangulo(base, altura)}")
+
+print("--- Perímetro del Triángulo ---")
+l1 = pedir_numero("Lado 1: ")
+l2 = pedir_numero("Lado 2: ")
+l3 = pedir_numero("Lado 3: ")
+print(f"Perímetro: {perimetro_triangulo(l1, l2, l3)}")
